@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4F9AB499-505E-4515-8079-D647C6F5029A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBooking.Domain", "src\RoomBooking.Domain\RoomBooking.Domain.csproj", "{1D100DBB-5C43-456C-A596-9EE983E5F30D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBooking.Application", "src\RoomBooking.Application\RoomBooking.Application.csproj", "{A50D607E-9D1C-4E4E-9212-7BF02DCE0415}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBooking.Infrastructure", "src\RoomBooking.Infrastructure\RoomBooking.Infrastructure.csproj", "{D04074F1-3266-444E-B5E5-F7ABDD025D3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomBooking.Api", "src\RoomBooking.Api\RoomBooking.Api.csproj", "{5FBF290C-CAA4-45B0-817B-B1382EDC8413}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D100DBB-5C43-456C-A596-9EE983E5F30D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D100DBB-5C43-456C-A596-9EE983E5F30D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D100DBB-5C43-456C-A596-9EE983E5F30D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D100DBB-5C43-456C-A596-9EE983E5F30D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A50D607E-9D1C-4E4E-9212-7BF02DCE0415}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A50D607E-9D1C-4E4E-9212-7BF02DCE0415}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A50D607E-9D1C-4E4E-9212-7BF02DCE0415}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A50D607E-9D1C-4E4E-9212-7BF02DCE0415}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D04074F1-3266-444E-B5E5-F7ABDD025D3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D04074F1-3266-444E-B5E5-F7ABDD025D3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D04074F1-3266-444E-B5E5-F7ABDD025D3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D04074F1-3266-444E-B5E5-F7ABDD025D3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FBF290C-CAA4-45B0-817B-B1382EDC8413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FBF290C-CAA4-45B0-817B-B1382EDC8413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FBF290C-CAA4-45B0-817B-B1382EDC8413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FBF290C-CAA4-45B0-817B-B1382EDC8413}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1D100DBB-5C43-456C-A596-9EE983E5F30D} = {4F9AB499-505E-4515-8079-D647C6F5029A}
+		{A50D607E-9D1C-4E4E-9212-7BF02DCE0415} = {4F9AB499-505E-4515-8079-D647C6F5029A}
+		{D04074F1-3266-444E-B5E5-F7ABDD025D3B} = {4F9AB499-505E-4515-8079-D647C6F5029A}
+		{5FBF290C-CAA4-45B0-817B-B1382EDC8413} = {4F9AB499-505E-4515-8079-D647C6F5029A}
+	EndGlobalSection
+EndGlobal
